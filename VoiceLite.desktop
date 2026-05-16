@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=VoiceLite
+Comment=Run local VoiceLite assistant with Gemma 4 E2B llama-server
+# Share-friendly: the shell scripts auto-detect their own folder.
+# If needed, edit only the Exec path below to point at start-voicelite-desktop.sh.
+Exec=/home/pi/VoiceLite/start-voicelite-desktop.sh
+Icon=utilities-terminal
+Terminal=true
+Categories=Utility;
+StartupNotify=true
